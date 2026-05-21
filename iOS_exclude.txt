@@ -130,3 +130,7 @@ psapi.nrk.no
 
 api.autonomic.ai  #FordPass
 api.mps.ford.com  #FordPass
+apple.map.fastly.net
+*.apple.map.fastly.net
+*.fe2.apple-dns.net
+*.g.aaplimg.com
